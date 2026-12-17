@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0b0b16;
+            color: white;
+        }
+        .navbar {
+            background-color: #151525;
+        }
+        .navbar-brand {
+            color: #a855f7;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .navbar-brand {
+            color: #c084fc;
+        }
+        .nav-link {
+            color: white;
+        }
+        .nav-link {
+            color: #a855f7;
+        }
+        .hero h1 {
+            font-size: 55px;
+            font-weight: bold;
+        }
+        .hero span {
+            color: #a855f7;
+        }
+        .btn-purple {
+            background-color: #9333ea;
+            color: white;
+            border: none;
+        }
+        .btn-purple {
+            background-color: #6b21a8;
+            color: white;
+        }
+        .game-card {
+            background-color: #19192b;
+            border: none;
+            color: white;
+            transition: 0.3s;
+        }
+        .game-card {
+            transform: translateY(-8px);
+        }
+        .game-card img {
+            height: 190px;
+            object-fit: cover;
+        }
+        .about {
+            background-color: #19192b;
+        }
+        .footer {
+            background-color: #080811;
+            margin-left: 200px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">GameZone</a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#games">Games</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-purple ms-lg-4 mt-3 mt-lg-0">
+                    Join Us
+                </button>
+            </div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="container">
+            <h1>WELCOME TO<br>
+                <span>GAME ZONE</span>
+            </h1>
+            <p class="fs-5 mt-3">
+                Discover amazing games and enjoy
+                unlimited adventures.
+            </p>
+            <a href="#games" class="btn btn-purple btn-lg mt-3">
+                Explore Games
+            </a>
+        </div>
+    </section>
+    <section class="container py-5" id="games">
+        <h2 class="text-center mb-5">
+            Popular <span style="color:#a855f7;">Games</span>
+        </h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card game-card h-100">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600"
+                        class="card-img-top" alt="Gaming">
+                    <div class="card-body">
+                        <h4>Cyber Arena</h4>
+                        <p class="text-secondary">
+                            Action / Adventure
+                        </p>
+                        <button class="btn btn-purple">
+                            Play Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card game-card h-100">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600"
+                        class="card-img-top" alt="Computer game">
+                    <div class="card-body">
+                        <h4>War Zone</h4>
+                        <p class="text-secondary">
+                            Action / Shooting
+                        </p>
+                        <button class="btn btn-purple">
+                            Play Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card game-card h-100">
+                    <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600"
+                        class="card-img-top" alt="Game controller">
+                    <div class="card-body">
+                        <h4>Speed Racing</h4>
+                        <p class="text-secondary">
+                            Racing / Sport
+                        </p>
+                        <button class="btn btn-purple">
+                            Play Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about py-5" id="about">
+        <div class="container text-center">
+            <h2 class="mb-4">
+                About <span style="color:#a855f7;">GameZone</span>
+            </h2>
+            <p class="text-secondary fs-5">
+                GameZone is a place for gamers.
+                Discover your favorite games and
+                enjoy an amazing gaming experience!
+            </p>
+            <button class="btn btn-purple mt-3">
+                Learn More
+            </button>
+        </div>
+    </section>
+    <footer class="py-4 text-center" id="contact">
+        <h3 style="color:#a855f7;">GameZone</h3>
+        <p class="text-secondary mb-0">
+            © 2026 GameZone. All Rights Reserved.
+        </p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
